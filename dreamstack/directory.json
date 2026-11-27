@@ -1,0 +1,11 @@
+{
+  "requests": "https://github.com/darrinsimmons/darrinsimmons.github.io/issues/new",
+  "apps": [
+    {
+      "repo": "https://github.com/darrinsimmons/Finances",
+      "name": "Household Finances",
+      "summary": "Model and discuss household money decisions, centered on retirement.",
+      "private": true
+    }
+  ]
+}
