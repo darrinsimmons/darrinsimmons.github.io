@@ -1,5 +1,6 @@
 {
   "requests": "https://github.com/darrinsimmons/darrinsimmons.github.io/issues/new",
+  "submit": "https://github.com/darrinsimmons/DreamStack/issues/new",
   "apps": [
     {
       "repo": "https://github.com/darrinsimmons/Finances",
