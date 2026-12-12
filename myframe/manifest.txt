@@ -1,0 +1,4 @@
+# MyFrame updates. Made by tools/frame_updates.py. Each line is signed: don't edit.
+cert 1 20291210 MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMhU2K7WUgOgOPEjXr6XmYjKkRRiCyJAAOObTS09FE2huLi+JsC7RjmQz5isDD1U1ujJjwqkggQi6M3+1UKbmnQ== 1 MEUCIQDT2nAA+77GmzcKq5Wg0t6fq2wjOWrlOMCOMQmW/rGyngIgc5gshxSGxyOHijfvGG9aSBxsKzjYiB7Uu3kQcFad4zY=
+release cyd2usb 2 1254240 3f13b5862cd1fc96b6e0ebd3b5b81f00e30d5cc33498fc671eb417b2eaf54241 firmware/cyd2usb-v2.bin 1 MEYCIQDc8VJJd+NUEZn/wZcyM4YUImzD0VduKvUTrIWD9dGyuAIhALKF8qq+LCfFj2Tywp1aIqQ4F1cT3M5BHpEVp7/3KFK+
+release cyd 2 1254336 0066f282ed0f70579a91ead1bef46b21d1ad081c8310c195254d11da29979fe7 firmware/cyd-v2.bin 1 MEQCICTXlI4YDUPeUvcbUPgAPKmJ5fTqrkH8tsKbkLcoAFeMAiAq6KM8YgsQZk69tix7Bd8UdgOg9/9BJ+qGSNCs6y3X7A==
